@@ -1,0 +1,602 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700;800;900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=DM+Serif+Display&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Averia+Serif+Libre:wght@300&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Bree+Serif&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Alexandria:wght@300&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Asap:wght@300&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Abril+Fatface&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Yeseva+One&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Alfa+Slab+One&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Ultra&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz@6..96&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap");
+
+html {
+  scroll-behavior: smooth;
+  -ms-text-size-adjust: 100%;
+  -webkit-text-size-adjust: 100%;
+}
+* {
+  box-sizing: content-box;
+}
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #f0f0f0;
+  border: 0;
+}
+.jumbotron {
+  height: 600px;
+}
+/* nav */
+.links li {
+  list-style: none;
+}
+
+.links a {
+  color: white;
+  font-size: 1rem;
+  font-family: Georgia, "Times New Roman", Times, serif;
+  text-decoration: none;
+}
+
+.dropdown_menu a {
+  color: white;
+  font-size: 1rem;
+  font-family: Georgia, "Times New Roman", Times, serif;
+  text-decoration: none;
+}
+
+a:hover {
+  color: orange;
+}
+.links a:hover {
+  color: orange;
+}
+
+/* header section */
+
+header {
+  position: relative;
+  padding: 0 2rem;
+}
+
+.navbar {
+  width: 100%;
+  height: 60px;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.navbar img {
+  position: relative;
+  float: left;
+  width: 120px;
+  height: 55px;
+  background-position: 50% 50%;
+  background-repeat: no-repeat;
+  background-size: cover;
+  cursor: pointer;
+}
+.logo :hover {
+  background-color: rgb(255, 255, 255, 0.1);
+}
+.navbar .links {
+  display: flex;
+  gap: 2rem;
+}
+
+.navbar .toggle_btn {
+  color: white;
+  font-size: 1.5rem;
+  cursor: pointer;
+  display: none;
+}
+
+.action_btn {
+  background-color: orange;
+  color: black;
+  padding: 0.5rem 1rem;
+  border: none;
+  outline: none;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: scale 0.2 ease;
+}
+
+.action_btn:hover {
+  scale: 1.05;
+  color: black;
+}
+
+.action_btn:active {
+  scale: 0.95;
+}
+/* Dropdown menu */
+.dropdown_menu {
+  display: none;
+  position: absolute;
+  right: 2rem;
+  top: 60px;
+  width: 300px;
+  height: 0;
+  background: rgb(255, 255, 255, 0.1);
+  backdrop-filter: blur(15px);
+  border-radius: 10px;
+  overflow: hidden;
+  transition: height 0.2 cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+.dropdown_menu.open {
+  height: 240px;
+}
+
+.dropdown_menu li {
+  padding: 0.7rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dropdown_menu .action_btn {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+/* Responsive design */
+@media (max-width: 992px) {
+  .navbar .links,
+  .navbar .action_btn {
+    display: none;
+  }
+
+  .navbar .toggle_btn {
+    display: block;
+  }
+  .dropdown_menu {
+    display: block;
+  }
+}
+
+@media (max-width: 576px) {
+  .dropdown_menu {
+    left: 2rem;
+    width: unset;
+  }
+}
+
+/* Home Hover static function */
+
+/* Collapse Button */
+
+/*Go top button */
+
+.header-home-container {
+  background-color: #8c0b0b;
+  padding-bottom: 5rem;
+  z-index: -1;
+  color: white;
+}
+.header-home-container .home-grid-container {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  padding: 40px;
+}
+.header-home-container .home-grid-item {
+  background-color: transparent;
+  margin-top: 30px;
+  padding: 10px;
+}
+.header-home-container .home-grid-item h1 {
+  font-family: Georgia, "Times New Roman", Times, serif;
+  color: white;
+  font-size: 60px;
+}
+.header-home-container .home-grid-item p {
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-size: 30px;
+
+  font-weight: 100;
+}
+
+.image-container img {
+  display: block;
+  background-image: url("https://c1.wallpaperflare.com/preview/202/734/520/graduation-cap-graduation-cap-achievement.jpg");
+  background-repeat: no-repeat;
+  background-size: fill;
+  background-position: center;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  grid-column: 1/ 5;
+}
+.container {
+  background-color: transparent;
+  padding: 0;
+  width: 100%;
+}
+.container .why-college-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background-color: transparent;
+  padding: 0px 20px;
+  padding-bottom: 5rem;
+}
+.container .why-college-container .college-row {
+  background-color: transparent;
+}
+.container .why-college-container .college-col {
+  background-color: transparent;
+}
+.container .why-college-container .college-col img {
+  object-fit: fill;
+  background-repeat: no-repeat;
+  background-size: fill;
+  background-position: center;
+  width: 100%;
+  height: auto;
+  border-radius: 30px;
+}
+.container .why-college-container .college-col h1 {
+  background-color: transparent;
+  font-family: Georgia, "Times New Roman", Times, serif;
+  display: inline-block;
+  text-align: left;
+  font-size: 90px;
+  padding: 20px 30px;
+}
+.container .why-college-container .college-col h2 {
+  background-color: transparent;
+  font-family: Georgia, "Times New Roman", Times, serif;
+  display: inline-block;
+  text-align: left;
+  font-size: 40px;
+  padding: 20px 30px;
+}
+.container .why-college-container .college-col p {
+  display: inline-block;
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-size: 16px;
+  padding: 20px 20px;
+  text-align: left;
+  background-color: transparent;
+}
+
+.content {
+  display: none;
+  transition: 0.5s linear;
+  background-color: transparent;
+  padding: 0px;
+}
+#check {
+  display: none;
+}
+label {
+  display: inline-block;
+  background-color: orange;
+  position: relative;
+  padding: 10px;
+  bottom: 40px;
+  color: black;
+  text-decoration: none;
+  cursor: pointer;
+  font-weight: 600;
+  border-radius: 20px;
+}
+#check:checked ~ .content {
+  display: block;
+}
+#check:checked ~ label {
+  visibility: hidden;
+}
+#check:checked ~ label:after {
+  content: "show less";
+  background-color: orange;
+  padding: 10px;
+  color: black;
+  display: block;
+  font-weight: 600;
+  visibility: visible;
+  border-radius: 20px;
+}
+
+/* Cards */
+.container .row {
+  border-radius: 0px;
+  padding: 0px 20px;
+  width: 100%;
+  background: transparent;
+  color: black;
+}
+
+.container .col {
+  border-radius: 0px;
+  background: none;
+  padding: 0px 20px;
+  width: 100%;
+  color: inherit;
+  padding-bottom: 5rem;
+}
+.container .row .col img {
+  background-color: transparent;
+  padding: 0px 20px;
+  width: 40px;
+}
+
+.container .row .col p {
+  display: inline-block;
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-size: 16px;
+  padding:  0px 20px;
+  text-align: left;
+  background-color: transparent;
+}
+.container .col h2 {
+  background-color: transparent;
+  font-family: Georgia, "Times New Roman", Times, serif;
+  display: inline-block;
+  font-size: 70px;
+}
+.col span {
+  display: block;
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-size: 16px;
+  text-align: right;
+  font-weight: 400;
+}
+
+.col h2 {
+  font-size: 40px;
+}
+.container .row .col {
+  padding: 1rem 1rem;
+}
+main {
+  width: auto;
+  padding-bottom: 10rem;
+}
+.container .learnMoreButton {
+  margin-top: 20px;
+  padding-bottom: 0px;
+  background-color: red;
+}
+.container .learnMoreButton a {
+  text-decoration: underline;
+}
+
+footer {
+  background-color: #e5e7e9;
+  padding: 40px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-content {
+  flex-basis: 60%;
+}
+
+.footer-social {
+  flex-basis: 20%;
+}
+
+.footer-logo {
+  flex-basis: 20%;
+  text-align: center;
+}
+
+h3 {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+p {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  justify-content: space-between;
+}
+
+ul li {
+  margin-right: 10px;
+}
+
+ul li:last-child {
+  margin-right: 0;
+}
+
+ul li {
+  color: #333;
+  font-size: 24px;
+}
+
+.fa-facebook {
+  color: #3b5998;
+  font-size: 24px;
+}
+
+.fa-twitter {
+  color: #1da1f2;
+  font-size: 24px;
+}
+
+.fa-instagram {
+  color: #e1306c;
+  font-size: 24px;
+}
+
+.footer-logo img {
+  max-width: 80%;
+  height: auto;
+}
+
+/* Media Query */
+@media (min-width: 100px) and (max-width: 1128px) {
+  main {
+    width: 100%;
+  }
+.jumbotron {
+  height: 400px;
+  width: 100%;
+  
+}
+  .container .row {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    position: relative;
+    left: 12px;
+    padding: 3rem 30px;
+  }
+
+  .container .row .col p {
+    font-size: 20px;
+  }
+
+  .container .col h2 {
+    background-color: transparent;
+    font-family: Georgia, "Times New Roman", Times, serif;
+    display: inline-block;
+    font-size: 40px;
+  }
+
+  /*Collapse Button */
+
+  .container .why-college-container {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    background-color: transparent;
+    padding: 0px 20px;
+    padding-bottom: 5rem;
+  }
+  .container .why-college-container .college-row {
+    background-color: transparent;
+  }
+  .container .why-college-container .college-col {
+    background-color: transparent;
+  }
+  .container .why-college-container .college-col img {
+    object-fit: fill;
+    display: inline-block;
+    background-repeat: no-repeat;
+    background-size: fill;
+    background-position: center;
+    width: 100%;
+    border-radius: 30px;
+  }
+  .container .why-college-container .college-col h1 {
+    background-color: transparent;
+    display: inline-block;
+    text-align: left;
+    font-size: 60px;
+    padding: 0px;
+  }
+  .container .why-college-container .college-col p {
+    display: inline-block;
+    padding: 20px 20px;
+    text-align: left;
+    background-color: transparent;
+  }
+
+  .image-container img {
+    display: inline-block;
+    background-image: url("#");
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    width: 100%;
+    height: 100%;
+  }
+
+  footer {
+    background-color: #e5e7e9;
+    padding: 40px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .footer-content {
+    flex-basis: 60%;
+  }
+
+  .footer-social {
+    flex-basis: 20%;
+  }
+
+  .footer-logo {
+    flex-basis: 20%;
+    text-align: center;
+  }
+
+  h3 {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 20px;
+  }
+
+  p {
+    font-size: 16px;
+    margin-bottom: 10px;
+  }
+
+  ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: space-between;
+  }
+
+  ul li {
+    margin-right: 10px;
+  }
+
+  ul li:last-child {
+    margin-right: 0;
+  }
+
+  ul li {
+    color: #333;
+    font-size: 24px;
+  }
+
+  .fa-facebook {
+    color: #3b5998;
+    font-size: 24px;
+  }
+
+  .fa-twitter {
+    color: #1da1f2;
+    font-size: 24px;
+  }
+
+  .fa-instagram {
+    color: #e1306c;
+    font-size: 24px;
+  }
+
+  .footer-logo img {
+    max-width: 80%;
+    height: auto;
+  }
+}
